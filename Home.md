@@ -1,6 +1,10 @@
 # Welcome to the Michi wiki!
 
-![michi-removebg-preview](https://user-images.githubusercontent.com/40640735/217376542-5e614f79-aafc-4ecf-9ac8-8d718f2a0652.png)
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/40640735/217376542-5e614f79-aafc-4ecf-9ac8-8d718f2a0652.png" />
+</p>
+
 
 
 <a href="https://electroniccats.com/store/michi/">

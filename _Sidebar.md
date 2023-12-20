@@ -17,6 +17,8 @@
   * [Michi Bootloader mode](https://github.com/ElectronicCats/michi/wiki/3.-Understanding-Michi#michi-bootloader-mode)
 
 * [**First Steps**](https://github.com/ElectronicCats/michi/wiki/4.-First-Steps-with-Arduino)
+  * [Install Arduino IDE](https://github.com/ElectronicCats/michi/wiki/4.-First-Steps-with-Arduino#install-arduino-ide)
+  * [Install Michi package](https://github.com/ElectronicCats/michi/wiki/4.-First-Steps-with-Arduino#installation-instructions)
 
 * [**Examples**](https://github.com/ElectronicCats/michi/wiki/5.-Examples)
   * [Michi.ino](https://github.com/ElectronicCats/michi/wiki/5.-Examples#michiino)

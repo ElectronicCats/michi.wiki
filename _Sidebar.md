@@ -23,7 +23,7 @@
 * [**Examples**](https://github.com/ElectronicCats/michi/wiki/5.-Examples)
   * [Michi.ino](https://github.com/ElectronicCats/michi/wiki/5.-Examples#michiino)
 
-* [**FAQs**](https://github.com/ElectronicCats/pawprotector/wiki/FAQs)
+* [**FAQs**](https://github.com/ElectronicCats/michi/wiki/FAQs)
   * [What happens if pressing the key has no effect?](https://github.com/ElectronicCats/michi/wiki/FAQs#what-happens-if-pressing-the-key-has-no-effect)
   * [One of the keys won't stop being pressed over and over again! What should I do?](https://github.com/ElectronicCats/michi/wiki/FAQs#one-of-the-keys-wont-stop-being-pressed-over-and-over-again-what-should-i-do)
   * [My Michi does not respond, it is not recognized by the computer or I tried to program it and it failed.](https://github.com/ElectronicCats/michi/wiki/FAQs#my-michi-does-not-respond-it-is-not-recognized-by-the-computer-or-i-tried-to-program-it-and-it-failed)

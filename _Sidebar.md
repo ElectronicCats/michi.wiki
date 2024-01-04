@@ -22,3 +22,13 @@
 
 * [**Examples**](https://github.com/ElectronicCats/michi/wiki/5.-Examples)
   * [Michi.ino](https://github.com/ElectronicCats/michi/wiki/5.-Examples#michiino)
+
+* [**FAQs**](https://github.com/ElectronicCats/pawprotector/wiki/FAQs)
+  * [Does it support fast charging?](https://github.com/ElectronicCats/pawprotector/wiki/FAQs#does-it-support-fast-charging)
+  * [Does it need batteries or charging?](https://github.com/ElectronicCats/pawprotector/wiki/FAQs#does-it-need-batteries-or-charging)
+  * [Why You Need One?](https://github.com/ElectronicCats/pawprotector/wiki/FAQs#why-you-need-one)
+  * [Contact Us](https://github.com/ElectronicCats/pawprotector/wiki/FAQs#my-question-is-not-here-%EF%B8%8F)
+
+
+
+
